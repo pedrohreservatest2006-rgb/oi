@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carregando Imagens</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>🖼️ Carregando Imagens</h1>
+        
+        <p>Imagens são elementos essenciais para tornar seu site mais atraente e informativo. HTML oferece a tag &lt;img&gt; para inserir imagens.</p>
+        
+        <h2>📋 Código Completo</h2>
+        <div class="code-block">
+            <code>
+&lt;!-- Imagem local --&gt;<br>
+&lt;img src="imagens/foto.jpg" alt="Descrição da foto"&gt;<br><br>
+
+&lt;!-- Imagem externa --&gt;<br>
+&lt;img src="https://exemplo.com/imagem.png" alt="Imagem externa"&gt;<br><br>
+
+&lt;!-- Imagem com dimensões --&gt;<br>
+&lt;img src="logo.png" alt="Logo" width="200" height="100"&gt;<br><br>
+
+&lt;!-- Imagem com título --&gt;<br>
+&lt;img src="foto.jpg" alt="Paisagem" title="Clique para ampliar"&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 Tag IMG</h2>
+        
+        <h3>&lt;img&gt; - Image (Imagem)</h3>
+        <p><strong>O que faz:</strong> Insere uma imagem no documento HTML.</p>
+        <p><strong>Tag vazia:</strong> Não possui tag de fechamento (&lt;/img&gt; não existe).</p>
+        <p><strong>Atributos obrigatórios:</strong> src e alt.</p>
+        
+        <h2>🔍 Atributo SRC</h2>
+        
+        <h3>src - Source (Fonte)</h3>
+        <p><strong>O que faz:</strong> Define o caminho/URL da imagem.</p>
+        <p><strong>Obrigatório:</strong> Sim, sem ele a imagem não carrega.</p>
+        
+        <h3>Imagens Locais</h3>
+        <p><strong>Mesma pasta:</strong> Use apenas o nome do arquivo.</p>
+        <div class="code-block">
+            <code>&lt;img src="foto.jpg" alt="Foto"&gt;</code>
+        </div>
+        
+        <p><strong>Subpasta:</strong> Use o caminho relativo.</p>
+        <div class="code-block">
+            <code>&lt;img src="imagens/foto.jpg" alt="Foto"&gt;<br>
+&lt;img src="assets/img/logo.png" alt="Logo"&gt;</code>
+        </div>
+        
+        <p><strong>Pasta anterior:</strong> Use ../ para subir um nível.</p>
+        <div class="code-block">
+            <code>&lt;img src="../foto.jpg" alt="Foto"&gt;<br>
+&lt;img src="../../imagens/logo.png" alt="Logo"&gt;</code>
+        </div>
+        
+        <h3>Imagens Externas</h3>
+        <p><strong>URL completa:</strong> Use o endereço completo da imagem.</p>
+        <div class="code-block">
+            <code>&lt;img src="https://exemplo.com/imagem.png" alt="Imagem externa"&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Vantagem:</strong> Não ocupa espaço no seu servidor.</p>
+            <p><strong>Desvantagem:</strong> Depende do servidor externo estar online.</p>
+        </div>
+        
+        <h2>🔍 Atributo ALT</h2>
+        
+        <h3>alt - Alternative Text (Texto Alternativo)</h3>
+        <p><strong>O que faz:</strong> Descreve a imagem para acessibilidade e quando ela não carrega.</p>
+        <p><strong>Obrigatório:</strong> Sim, essencial para acessibilidade.</p>
+        <p><strong>Quando aparece:</strong> Se a imagem não carregar ou para leitores de tela.</p>
+        <div class="code-block">
+            <code>&lt;img src="cachorro.jpg" alt="Cachorro golden retriever correndo no parque"&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Boas descrições:</strong></p>
+            <ul>
+                <li>✅ "Logo da empresa XYZ em azul"</li>
+                <li>✅ "Gráfico mostrando crescimento de vendas em 2024"</li>
+                <li>✅ "Foto de uma praia ao pôr do sol"</li>
+                <li>❌ "imagem" (muito genérico)</li>
+                <li>❌ "foto123.jpg" (nome de arquivo)</li>
+            </ul>
+        </div>
+        
+        <h2>🔍 Dimensões da Imagem</h2>
+        
+        <h3>width e height</h3>
+        <p><strong>O que fazem:</strong> Definem largura e altura da imagem em pixels.</p>
+        <p><strong>Opcional:</strong> Mas recomendado para melhor performance.</p>
+        <div class="code-block">
+            <code>&lt;img src="logo.png" alt="Logo" width="300" height="150"&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Vantagens de definir dimensões:</strong></p>
+            <ul>
+                <li>Evita "saltos" no layout enquanto a imagem carrega</li>
+                <li>Melhora a experiência do usuário</li>
+                <li>Ajuda no SEO</li>
+            </ul>
+        </div>
+        
+        <h3>Proporção</h3>
+        <p><strong>Atenção:</strong> Mantenha a proporção original para evitar distorção.</p>
+        <div class="code-block">
+            <code>&lt;!-- Imagem original: 400x200 --&gt;<br>
+&lt;img src="foto.jpg" alt="Foto" width="200" height="100"&gt; &lt;!-- ✅ Proporção mantida --&gt;<br>
+&lt;img src="foto.jpg" alt="Foto" width="200" height="200"&gt; &lt;!-- ❌ Distorcida --&gt;</code>
+        </div>
+        
+        <h2>🔍 Outros Atributos</h2>
+        
+        <h3>title - Título</h3>
+        <p><strong>O que faz:</strong> Exibe um tooltip quando o mouse passa sobre a imagem.</p>
+        <div class="code-block">
+            <code>&lt;img src="foto.jpg" alt="Paisagem" title="Clique para ampliar"&gt;</code>
+        </div>
+        
+        <h3>loading - Carregamento</h3>
+        <p><strong>O que faz:</strong> Controla quando a imagem deve ser carregada.</p>
+        <div class="code-block">
+            <code>&lt;img src="foto.jpg" alt="Foto" loading="lazy"&gt; &lt;!-- Carrega quando visível --&gt;<br>
+&lt;img src="logo.png" alt="Logo" loading="eager"&gt; &lt;!-- Carrega imediatamente --&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>loading="lazy":</strong> Melhora performance em páginas com muitas imagens.</p>
+        </div>
+        
+        <h2>📊 Formatos de Imagem</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Formato</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Uso</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Transparência</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">JPG/JPEG</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Fotos, imagens complexas</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">PNG</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Logos, ícones, gráficos</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">GIF</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Animações simples</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">SVG</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Ícones, logos vetoriais</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">WebP</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Formato moderno (menor tamanho)</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Sempre use alt:</strong> Essencial para acessibilidade e SEO</li>
+            <li><strong>Otimize imagens:</strong> Comprima antes de usar no site</li>
+            <li><strong>Use formatos adequados:</strong> JPG para fotos, PNG para logos</li>
+            <li><strong>Defina dimensões:</strong> Evita saltos no layout</li>
+            <li><strong>Use loading="lazy":</strong> Para imagens abaixo da dobra</li>
+            <li><strong>Nomes descritivos:</strong> Use "logo-empresa.png" em vez de "img123.png"</li>
+            <li><strong>Organize em pastas:</strong> Mantenha imagens em uma pasta separada</li>
+            <li><strong>Responsive:</strong> Use CSS para adaptar imagens a diferentes telas</li>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrutura Básica HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>🏗️ Estrutura Básica HTML</h1>
+        
+        <p>Todo documento HTML possui uma estrutura básica que define como o navegador deve interpretar e exibir o conteúdo da página.</p>
+        
+        <h2>📋 Código Completo</h2>
+        <div class="code-block">
+            <code>
+&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="pt-br"&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;meta charset="UTF-8"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Título da Página&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Olá, Mundo!&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Este é meu primeiro site.&lt;/p&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 Declaração DOCTYPE</h2>
+        
+        <h3>&lt;!DOCTYPE html&gt;</h3>
+        <p><strong>O que faz:</strong> Informa ao navegador que este é um documento HTML5.</p>
+        <p><strong>Posição:</strong> Sempre a primeira linha do arquivo.</p>
+        <p><strong>Obrigatório:</strong> Sim, sem ele o navegador pode entrar em "modo quirks".</p>
+        <div class="code-block">
+            <code>&lt;!DOCTYPE html&gt;</code>
+        </div>
+        
+        <h2>🔍 Tag HTML</h2>
+        
+        <h3>&lt;html&gt;</h3>
+        <p><strong>O que faz:</strong> Elemento raiz que envolve todo o conteúdo da página.</p>
+        <p><strong>Atributo lang:</strong> Define o idioma do documento (importante para SEO e acessibilidade).</p>
+        <div class="code-block">
+            <code>&lt;html lang="pt-br"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;!-- Todo o conteúdo aqui --&gt;<br>
+&lt;/html&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Exemplos de idiomas:</strong></p>
+            <ul>
+                <li><code>lang="pt-br"</code> - Português do Brasil</li>
+                <li><code>lang="en"</code> - Inglês</li>
+                <li><code>lang="es"</code> - Espanhol</li>
+                <li><code>lang="fr"</code> - Francês</li>
+            </ul>
+        </div>
+        
+        <h2>🔍 Seção HEAD</h2>
+        
+        <h3>&lt;head&gt;</h3>
+        <p><strong>O que faz:</strong> Contém metadados sobre o documento (informações que não são exibidas na página).</p>
+        <p><strong>Conteúdo típico:</strong> Título, charset, links para CSS, scripts, meta tags.</p>
+        
+        <h3>&lt;meta charset="UTF-8"&gt;</h3>
+        <p><strong>O que faz:</strong> Define a codificação de caracteres do documento.</p>
+        <p><strong>UTF-8:</strong> Suporta todos os caracteres (acentos, emojis, símbolos).</p>
+        <p><strong>Obrigatório:</strong> Sim, para exibir corretamente caracteres especiais.</p>
+        <div class="code-block">
+            <code>&lt;meta charset="UTF-8"&gt;</code>
+        </div>
+        
+        <h3>&lt;meta name="viewport"&gt;</h3>
+        <p><strong>O que faz:</strong> Controla como a página é exibida em dispositivos móveis.</p>
+        <p><strong>width=device-width:</strong> Largura da página = largura do dispositivo.</p>
+        <p><strong>initial-scale=1.0:</strong> Zoom inicial de 100%.</p>
+        <div class="code-block">
+            <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code>
+        </div>
+        
+        <h3>&lt;title&gt;</h3>
+        <p><strong>O que faz:</strong> Define o título que aparece na aba do navegador.</p>
+        <p><strong>Importante para:</strong> SEO, favoritos, histórico do navegador.</p>
+        <p><strong>Obrigatório:</strong> Sim, toda página deve ter um título.</p>
+        <div class="code-block">
+            <code>&lt;title&gt;Meu Site Incrível&lt;/title&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Resultado:</strong> O texto "Meu Site Incrível" aparece na aba do navegador.</p>
+        </div>
+        
+        <h2>🔍 Seção BODY</h2>
+        
+        <h3>&lt;body&gt;</h3>
+        <p><strong>O que faz:</strong> Contém todo o conteúdo visível da página.</p>
+        <p><strong>Conteúdo típico:</strong> Textos, imagens, links, formulários, vídeos, etc.</p>
+        <p><strong>Único:</strong> Só pode haver um &lt;body&gt; por página.</p>
+        <div class="code-block">
+            <code>&lt;body&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Bem-vindo!&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Este é o conteúdo visível.&lt;/p&gt;<br>
+&lt;/body&gt;</code>
+        </div>
+        
+        <h2>📊 Estrutura Completa Explicada</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Elemento</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Função</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Obrigatório</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;!DOCTYPE html&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Declara HTML5</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;html&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Elemento raiz</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;head&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Metadados</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;meta charset&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Codificação</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;title&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Título da aba</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;body&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Conteúdo visível</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Sempre use DOCTYPE:</strong> Garante renderização correta em todos os navegadores</li>
+            <li><strong>Defina o idioma:</strong> Use o atributo lang na tag &lt;html&gt;</li>
+            <li><strong>Use UTF-8:</strong> Suporta todos os caracteres e é o padrão moderno</li>
+            <li><strong>Inclua viewport:</strong> Essencial para sites responsivos</li>
+            <li><strong>Título descritivo:</strong> Ajuda em SEO e usabilidade</li>
+            <li><strong>Indentação:</strong> Use espaços ou tabs para organizar o código</li>
+            <li><strong>Comentários:</strong> Use &lt;!-- comentário --&gt; para documentar seu código</li>
+        </ul>
+    </div>
+</body>
+</html>

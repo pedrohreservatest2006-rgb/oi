@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionando Favicon</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>⭐ Adicionando Favicon</h1>
+        
+        <p>O favicon é o pequeno ícone que aparece na aba do navegador, nos favoritos e nos resultados de busca. Ele ajuda a identificar seu site rapidamente.</p>
+        
+        <h2>📋 Código Completo</h2>
+        <div class="code-block">
+            <code>
+&lt;!-- Dentro da tag &lt;head&gt; --&gt;<br><br>
+
+&lt;!-- Favicon básico (ICO) --&gt;<br>
+&lt;link rel="icon" href="favicon.ico" type="image/x-icon"&gt;<br><br>
+
+&lt;!-- Favicon PNG (recomendado) --&gt;<br>
+&lt;link rel="icon" href="favicon.png" type="image/png"&gt;<br><br>
+
+&lt;!-- Múltiplos tamanhos --&gt;<br>
+&lt;link rel="icon" href="favicon-16x16.png" sizes="16x16" type="image/png"&gt;<br>
+&lt;link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png"&gt;<br>
+&lt;link rel="icon" href="favicon-192x192.png" sizes="192x192" type="image/png"&gt;<br><br>
+
+&lt;!-- Apple Touch Icon --&gt;<br>
+&lt;link rel="apple-touch-icon" href="apple-touch-icon.png"&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 O que é Favicon?</h2>
+        
+        <h3>Favicon - Favorite Icon</h3>
+        <p><strong>O que é:</strong> Ícone pequeno que representa seu site.</p>
+        <p><strong>Onde aparece:</strong></p>
+        <ul>
+            <li>Aba do navegador (ao lado do título)</li>
+            <li>Barra de favoritos</li>
+            <li>Histórico de navegação</li>
+            <li>Resultados de busca (em alguns casos)</li>
+            <li>Tela inicial de dispositivos móveis</li>
+        </ul>
+        
+        <h2>🔍 Formato Básico</h2>
+        
+        <h3>Favicon ICO (Tradicional)</h3>
+        <p><strong>Formato:</strong> .ico (formato antigo, mas ainda suportado)</p>
+        <p><strong>Tamanho:</strong> Geralmente 16x16 ou 32x32 pixels</p>
+        <div class="code-block">
+            <code>&lt;link rel="icon" href="favicon.ico" type="image/x-icon"&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Vantagem:</strong> Compatível com navegadores antigos</p>
+            <p><strong>Desvantagem:</strong> Qualidade inferior, difícil de editar</p>
+        </div>
+        
+        <h3>Favicon PNG (Moderno)</h3>
+        <p><strong>Formato:</strong> .png (formato moderno, recomendado)</p>
+        <p><strong>Tamanho:</strong> 32x32 pixels ou maior</p>
+        <div class="code-block">
+            <code>&lt;link rel="icon" href="favicon.png" type="image/png"&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Vantagem:</strong> Melhor qualidade, transparência, fácil de criar</p>
+            <p><strong>Suporte:</strong> Todos os navegadores modernos</p>
+        </div>
+        
+        <h2>🔍 Múltiplos Tamanhos</h2>
+        
+        <h3>Por que usar múltiplos tamanhos?</h3>
+        <p><strong>Motivo:</strong> Diferentes dispositivos e contextos usam tamanhos diferentes.</p>
+        <p><strong>Resultado:</strong> Ícone sempre nítido, independente do tamanho.</p>
+        
+        <h3>Tamanhos Recomendados</h3>
+        <div class="code-block">
+            <code>
+&lt;!-- Navegadores desktop --&gt;<br>
+&lt;link rel="icon" href="favicon-16x16.png" sizes="16x16" type="image/png"&gt;<br>
+&lt;link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png"&gt;<br><br>
+
+&lt;!-- Tela inicial Android --&gt;<br>
+&lt;link rel="icon" href="favicon-192x192.png" sizes="192x192" type="image/png"&gt;<br>
+&lt;link rel="icon" href="favicon-512x512.png" sizes="512x512" type="image/png"&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 Apple Touch Icon</h2>
+        
+        <h3>Para dispositivos Apple</h3>
+        <p><strong>O que é:</strong> Ícone usado quando o site é adicionado à tela inicial do iOS/iPadOS.</p>
+        <p><strong>Tamanho:</strong> 180x180 pixels</p>
+        <div class="code-block">
+            <code>&lt;link rel="apple-touch-icon" href="apple-touch-icon.png"&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><strong>Dica:</strong> O iOS adiciona automaticamente bordas arredondadas e sombra.</p>
+        </div>
+        
+        <h2>🔍 Localização do Arquivo</h2>
+        
+        <h3>Raiz do Site (Recomendado)</h3>
+        <p><strong>Localização:</strong> Na pasta principal do site</p>
+        <div class="code-block">
+            <code>
+meu-site/<br>
+├── index.html<br>
+├── favicon.ico<br>
+├── favicon.png<br>
+└── apple-touch-icon.png
+            </code>
+        </div>
+        <p><strong>Código:</strong></p>
+        <div class="code-block">
+            <code>&lt;link rel="icon" href="favicon.png" type="image/png"&gt;</code>
+        </div>
+        
+        <h3>Pasta de Imagens</h3>
+        <p><strong>Localização:</strong> Dentro de uma pasta específica</p>
+        <div class="code-block">
+            <code>
+meu-site/<br>
+├── index.html<br>
+└── images/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── favicon.png<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└── apple-touch-icon.png
+            </code>
+        </div>
+        <p><strong>Código:</strong></p>
+        <div class="code-block">
+            <code>&lt;link rel="icon" href="images/favicon.png" type="image/png"&gt;</code>
+        </div>
+        
+        <h2>🔍 Como Criar um Favicon</h2>
+        
+        <h3>Método 1: Ferramentas Online</h3>
+        <div class="example-section">
+            <p><strong>Sites recomendados:</strong></p>
+            <ul>
+                <li>favicon.io - Gera favicons a partir de texto, emoji ou imagem</li>
+                <li>realfavicongenerator.net - Gera todos os tamanhos necessários</li>
+                <li>canva.com - Crie designs personalizados</li>
+            </ul>
+        </div>
+        
+        <h3>Método 2: Editor de Imagens</h3>
+        <div class="example-section">
+            <p><strong>Passos:</strong></p>
+            <ol>
+                <li>Crie uma imagem quadrada (ex: 512x512 pixels)</li>
+                <li>Use um design simples e reconhecível</li>
+                <li>Salve como PNG com fundo transparente</li>
+                <li>Redimensione para os tamanhos necessários</li>
+            </ol>
+        </div>
+        
+        <h3>Método 3: Emoji como Favicon</h3>
+        <div class="code-block">
+            <code>
+&lt;!-- Use um emoji diretamente --&gt;<br>
+&lt;link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🚀&lt;/text&gt;&lt;/svg&gt;"&gt;
+            </code>
+        </div>
+        
+        <h2>📊 Tabela de Tamanhos</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Tamanho</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Uso</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Dispositivo</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">16x16</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Aba do navegador</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Desktop</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">32x32</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Barra de tarefas</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Desktop</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">180x180</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Tela inicial</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">iOS/iPadOS</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">192x192</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Tela inicial</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Android</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">512x512</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Splash screen</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">PWA</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Design simples:</strong> Favicons são pequenos, evite detalhes complexos</li>
+            <li><strong>Cores contrastantes:</strong> Facilita visualização em diferentes fundos</li>
+            <li><strong>Formato PNG:</strong> Prefira PNG sobre ICO para melhor qualidade</li>
+            <li><strong>Múltiplos tamanhos:</strong> Forneça vários tamanhos para melhor resultado</li>
+            <li><strong>Fundo transparente:</strong> Adapta-se melhor a diferentes temas</li>
+            <li><strong>Teste em diferentes navegadores:</strong> Verifique como aparece em Chrome, Firefox, Safari</li>
+            <li><strong>Cache:</strong> Navegadores fazem cache do favicon, use Ctrl+F5 para atualizar</li>
+            <li><strong>Consistência:</strong> Use o mesmo ícone em todas as páginas do site</li>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML4 vs HTML5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>🔄 HTML4 vs HTML5</h1>
+        
+        <p>HTML5 é a versão mais recente do HTML, trazendo novos recursos, tags semânticas e melhor suporte para multimídia. Entenda as principais diferenças entre HTML4 e HTML5.</p>
+        
+        <h2>📋 Declaração DOCTYPE</h2>
+        
+        <h3>HTML4</h3>
+        <div class="code-block">
+            <code>
+&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"http://www.w3.org/TR/html4/strict.dtd"&gt;
+            </code>
+        </div>
+        <p><strong>Problema:</strong> Longo, difícil de lembrar, várias versões.</p>
+        
+        <h3>HTML5</h3>
+        <div class="code-block">
+            <code>&lt;!DOCTYPE html&gt;</code>
+        </div>
+        <p><strong>Vantagem:</strong> Simples, curto, fácil de lembrar!</p>
+        
+        <h2>🔍 Novas Tags Semânticas</h2>
+        
+        <h3>HTML4 - Apenas DIVs</h3>
+        <div class="code-block">
+            <code>
+&lt;div id="header"&gt;Cabeçalho&lt;/div&gt;<br>
+&lt;div id="nav"&gt;Navegação&lt;/div&gt;<br>
+&lt;div id="content"&gt;Conteúdo&lt;/div&gt;<br>
+&lt;div id="footer"&gt;Rodapé&lt;/div&gt;
+            </code>
+        </div>
+        <p><strong>Problema:</strong> Sem significado semântico, difícil para SEO e acessibilidade.</p>
+        
+        <h3>HTML5 - Tags Semânticas</h3>
+        <div class="code-block">
+            <code>
+&lt;header&gt;Cabeçalho&lt;/header&gt;<br>
+&lt;nav&gt;Navegação&lt;/nav&gt;<br>
+&lt;main&gt;Conteúdo&lt;/main&gt;<br>
+&lt;footer&gt;Rodapé&lt;/footer&gt;
+            </code>
+        </div>
+        <p><strong>Vantagem:</strong> Significado claro, melhor SEO, acessibilidade aprimorada.</p>
+        
+        <h2>🔍 Novas Tags HTML5</h2>
+        
+        <h3>Estrutura</h3>
+        <div class="example-section">
+            <ul>
+                <li><strong>&lt;header&gt;</strong> - Cabeçalho da página ou seção</li>
+                <li><strong>&lt;nav&gt;</strong> - Navegação principal</li>
+                <li><strong>&lt;main&gt;</strong> - Conteúdo principal</li>
+                <li><strong>&lt;article&gt;</strong> - Conteúdo independente</li>
+                <li><strong>&lt;section&gt;</strong> - Seção temática</li>
+                <li><strong>&lt;aside&gt;</strong> - Conteúdo relacionado</li>
+                <li><strong>&lt;footer&gt;</strong> - Rodapé</li>
+            </ul>
+        </div>
+        
+        <h3>Multimídia</h3>
+        <div class="example-section">
+            <ul>
+                <li><strong>&lt;audio&gt;</strong> - Reproduz áudio sem plugins</li>
+                <li><strong>&lt;video&gt;</strong> - Reproduz vídeo sem plugins</li>
+                <li><strong>&lt;canvas&gt;</strong> - Desenha gráficos com JavaScript</li>
+                <li><strong>&lt;svg&gt;</strong> - Gráficos vetoriais</li>
+            </ul>
+        </div>
+        
+        <h3>Formulários</h3>
+        <div class="example-section">
+            <ul>
+                <li><strong>&lt;datalist&gt;</strong> - Lista de opções para input</li>
+                <li><strong>&lt;output&gt;</strong> - Resultado de cálculo</li>
+                <li><strong>Novos tipos de input:</strong> email, url, number, range, date, color, etc.</li>
+            </ul>
+        </div>
+        
+        <h2>🔍 Multimídia</h2>
+        
+        <h3>HTML4 - Plugins Necessários</h3>
+        <div class="code-block">
+            <code>
+&lt;!-- Vídeo com Flash Player --&gt;<br>
+&lt;object data="video.swf"&gt;&lt;/object&gt;<br><br>
+
+&lt;!-- Áudio com plugin --&gt;<br>
+&lt;embed src="audio.mp3"&gt;
+            </code>
+        </div>
+        <p><strong>Problema:</strong> Dependia de plugins (Flash, QuickTime), problemas de segurança.</p>
+        
+        <h3>HTML5 - Nativo</h3>
+        <div class="code-block">
+            <code>
+&lt;!-- Vídeo nativo --&gt;<br>
+&lt;video controls&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;source src="video.mp4" type="video/mp4"&gt;<br>
+&lt;/video&gt;<br><br>
+
+&lt;!-- Áudio nativo --&gt;<br>
+&lt;audio controls&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;source src="audio.mp3" type="audio/mpeg"&gt;<br>
+&lt;/audio&gt;
+            </code>
+        </div>
+        <p><strong>Vantagem:</strong> Sem plugins, mais seguro, funciona em todos os dispositivos.</p>
+        
+        <h2>🔍 Gráficos e Desenhos</h2>
+        
+        <h3>HTML4</h3>
+        <p><strong>Limitação:</strong> Apenas imagens estáticas ou Flash para gráficos dinâmicos.</p>
+        
+        <h3>HTML5 - Canvas</h3>
+        <div class="code-block">
+            <code>
+&lt;canvas id="meuCanvas" width="200" height="100"&gt;&lt;/canvas&gt;<br><br>
+
+&lt;script&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;const canvas = document.getElementById('meuCanvas');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;const ctx = canvas.getContext('2d');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ctx.fillStyle = 'blue';<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ctx.fillRect(10, 10, 150, 80);<br>
+&lt;/script&gt;
+            </code>
+        </div>
+        <p><strong>Vantagem:</strong> Desenha gráficos, animações e jogos com JavaScript.</p>
+        
+        <h2>🔍 Armazenamento Local</h2>
+        
+        <h3>HTML4 - Apenas Cookies</h3>
+        <div class="code-block">
+            <code>
+document.cookie = "usuario=João; expires=Fri, 31 Dec 2024 23:59:59 GMT";
+            </code>
+        </div>
+        <p><strong>Limitações:</strong> Apenas 4KB, enviado em cada requisição, menos seguro.</p>
+        
+        <h3>HTML5 - localStorage e sessionStorage</h3>
+        <div class="code-block">
+            <code>
+// Armazena até 5-10MB<br>
+localStorage.setItem('usuario', 'João');<br>
+const usuario = localStorage.getItem('usuario');<br><br>
+
+// Apenas durante a sessão<br>
+sessionStorage.setItem('token', 'abc123');
+            </code>
+        </div>
+        <p><strong>Vantagem:</strong> Mais espaço, não enviado ao servidor, mais rápido.</p>
+        
+        <h2>🔍 Formulários Aprimorados</h2>
+        
+        <h3>HTML4 - Tipos Limitados</h3>
+        <div class="code-block">
+            <code>
+&lt;input type="text" name="email"&gt;<br>
+&lt;input type="text" name="data"&gt;
+            </code>
+        </div>
+        <p><strong>Problema:</strong> Validação manual com JavaScript.</p>
+        
+        <h3>HTML5 - Novos Tipos</h3>
+        <div class="code-block">
+            <code>
+&lt;input type="email" required&gt;<br>
+&lt;input type="url" placeholder="https://..."&gt;<br>
+&lt;input type="number" min="1" max="100"&gt;<br>
+&lt;input type="date"&gt;<br>
+&lt;input type="color"&gt;<br>
+&lt;input type="range" min="0" max="100"&gt;
+            </code>
+        </div>
+        <p><strong>Vantagem:</strong> Validação automática, teclados específicos em mobile.</p>
+        
+        <h2>🔍 APIs JavaScript</h2>
+        
+        <h3>Novas APIs em HTML5</h3>
+        <div class="example-section">
+            <ul>
+                <li><strong>Geolocation API:</strong> Localização do usuário</li>
+                <li><strong>Drag and Drop API:</strong> Arrastar e soltar elementos</li>
+                <li><strong>Web Workers:</strong> JavaScript em background</li>
+                <li><strong>WebSocket:</strong> Comunicação em tempo real</li>
+                <li><strong>History API:</strong> Manipula histórico do navegador</li>
+                <li><strong>File API:</strong> Lê arquivos locais</li>
+            </ul>
+        </div>
+        
+        <h2>🔍 Tags Obsoletas</h2>
+        
+        <h3>Removidas em HTML5</h3>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Tag HTML4</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Alternativa HTML5</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;font&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Use CSS (font-family, color)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;center&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Use CSS (text-align: center)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;big&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Use CSS (font-size)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;frame&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Use &lt;iframe&gt; ou CSS Grid</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;acronym&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Use &lt;abbr&gt;</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>📊 Comparação Resumida</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Recurso</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">HTML4</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">HTML5</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">DOCTYPE</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Longo e complexo</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Simples</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Tags Semânticas</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Vídeo/Áudio</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Plugins</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Nativo</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Canvas</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Armazenamento</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Cookies (4KB)</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">localStorage (5-10MB)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Validação Forms</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Manual (JS)</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Automática</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Geolocalização</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Mobile</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Limitado</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Otimizado</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Use HTML5:</strong> É o padrão atual, suportado por todos os navegadores modernos</li>
+            <li><strong>Evite tags obsoletas:</strong> Não use &lt;font&gt;, &lt;center&gt;, &lt;big&gt;</li>
+            <li><strong>Use tags semânticas:</strong> Melhora SEO e acessibilidade</li>
+            <li><strong>Aproveite novos recursos:</strong> Vídeo/áudio nativos, canvas, localStorage</li>
+            <li><strong>Validação de formulários:</strong> Use os novos tipos de input</li>
+            <li><strong>Mobile-first:</strong> HTML5 é otimizado para dispositivos móveis</li>
+            <li><strong>Sem plugins:</strong> Evite Flash e outros plugins obsoletos</li>
+            <li><strong>DOCTYPE simples:</strong> Sempre use &lt;!DOCTYPE html&gt;</li>
+        </ul>
+    </div>
+</body>
+</html>

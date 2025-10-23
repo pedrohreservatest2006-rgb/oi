@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Interativo de HTML, CSS e JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>📚 Manual Interativo de HTML, CSS e JavaScript</h1>
+        <p class="subtitle">Aprenda os conceitos fundamentais com exemplos práticos</p>
+        <div class="clock" id="clock">00:00:00</div>
+    </header>
+
+    <main class="container" id="cardsContainer">
+        <div class="card" onclick="window.location.href='estrutura-basica.html'">
+            <div class="card-icon">🏗️</div>
+            <h2>Estrutura Básica HTML</h2>
+            <p>Aprenda a estrutura fundamental de um documento HTML →</p>
+        </div>
+
+        <div class="card" onclick="window.location.href='imagens.html'">
+            <div class="card-icon">🖼️</div>
+            <h2>Carregando Imagens</h2>
+            <p>Como adicionar imagens locais e externas no seu site →</p>
+        </div>
+
+        <div class="card" onclick="window.location.href='favicon.html'">
+            <div class="card-icon">⭐</div>
+            <h2>Adicionando Favicon</h2>
+            <p>Coloque um ícone personalizado na aba do navegador →</p>
+        </div>
+
+        <div class="card" onclick="window.location.href='titulos.html'">
+            <div class="card-icon">📋</div>
+            <h2>Hierarquia de Títulos</h2>
+            <p>Entenda os níveis de títulos H1 até H6 →</p>
+        </div>
+
+        <div class="card" onclick="window.location.href='semantica.html'">
+            <div class="card-icon">🐤</div>
+            <h2>Tags Semânticas</h2>
+            <p>Use tags com significado como address →</p>
+        </div>
+
+        <div class="card" onclick="window.location.href='html4-vs-html5.html'">
+            <div class="card-icon">🔄</div>
+            <h2>HTML4 vs HTML5</h2>
+            <p>Diferenças entre versões antigas e modernas →</p>
+        </div>
+
+        <div class="card" onclick="window.location.href='formatacao.html'">
+            <div class="card-icon">🦜</div>
+            <h2>Formatação de Texto</h2>
+            <p>Negrito, itálico, sublinhado e outras formatações →</p>
+        </div>
+
+        <div class="card card-add" onclick="window.location.href='adicionar-topico.html'">
+            <div class="card-icon">➕</div>
+            <h2>Adicionar Tópico</h2>
+            <p>Crie novos blocos de explicação personalizados →</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

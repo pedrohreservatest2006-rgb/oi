@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Tópico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="back-button" onclick="window.location.href='index.html'">
+        ← Voltar ao Menu
+    </div>
+
+    <div class="add-topic-container">
+        <h1>✏️ Editar Tópico</h1>
+        <p class="subtitle">Modifique o conteúdo do seu tópico personalizado</p>
+
+        <form id="editTopicForm" class="add-form">
+            <div class="form-group">
+                <label for="topicTitle">Título do Tópico:</label>
+                <input 
+                    type="text" 
+                    id="topicTitle" 
+                    name="topicTitle" 
+                    required
+                    maxlength="100"
+                    aria-label="Título do tópico"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="topicDescription">Descrição:</label>
+                <input 
+                    type="text" 
+                    id="topicDescription" 
+                    name="topicDescription"
+                    maxlength="200"
+                    aria-label="Descrição do tópico"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="topicIcon">Ícone:</label>
+                <select id="topicIcon" name="topicIcon" aria-label="Selecione um ícone">
+                    <option value="💻">💻 Código Geral</option>
+                    <option value="📝">📝 Formulário</option>
+                    <option value="🎨">🎨 Design/CSS</option>
+                    <option value="⚡">⚡ JavaScript</option>
+                    <option value="🖼️">🖼️ Imagens</option>
+                    <option value="📊">📊 Tabelas</option>
+                    <option value="🏗️">🏗️ Estrutura HTML</option>
+                    <option value="🔗">🔗 Links e Navegação</option>
+                </select>
+            </div>
+
+            <div id="codeBlocksContainer"></div>
+
+            <div class="add-block-buttons">
+                <button type="button" class="btn-add-block" onclick="addCodeBlock('html')">+ Adicionar HTML</button>
+                <button type="button" class="btn-add-block" onclick="addCodeBlock('css')">+ Adicionar CSS</button>
+                <button type="button" class="btn-add-block" onclick="addCodeBlock('js')">+ Adicionar JavaScript</button>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-save" id="btnSave">💾 Salvar Alterações</button>
+                <button type="button" class="btn-cancel" onclick="history.back()">❌ Cancelar</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="editar-topico.js"></script>
+</body>
+</html>

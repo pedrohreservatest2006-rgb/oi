@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Novo Tópico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>➕ Adicionar Novo Tópico</h1>
+        <p class="subtitle">Crie um novo bloco de explicação para o manual</p>
+    </header>
+
+    <main class="container">
+        <div class="content-page">
+            <a href="index.html" class="back-link">← Voltar ao menu</a>
+
+            <form id="addTopicForm" class="add-topic-form">
+                <div class="form-group">
+                    <label for="topicTitle">Título do Tópico:</label>
+                    <input 
+                        type="text" 
+                        id="topicTitle" 
+                        placeholder="Ex: Trabalhando com Imagens"
+                        aria-label="Digite o título do tópico"
+                    >
+                    <small>Deixe em branco para gerar automaticamente</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="topicDescription">Descrição:</label>
+                    <textarea 
+                        id="topicDescription" 
+                        rows="3"
+                        placeholder="Ex: Aprenda a adicionar e manipular imagens no HTML"
+                        aria-label="Digite a descrição do tópico"
+                    ></textarea>
+                    <small>Deixe em branco para gerar automaticamente</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="topicIcon">Ícone (emoji):</label>
+                    <input 
+                        type="text" 
+                        id="topicIcon" 
+                        placeholder="Ex: 🖼️"
+                        maxlength="2"
+                        aria-label="Digite um emoji para o ícone"
+                    >
+                    <small>Deixe em branco para gerar automaticamente</small>
+                </div>
+
+                <hr style="margin: 30px 0; border: 1px solid #e0e0e0;">
+
+                <h2>📝 Blocos de Código</h2>
+                <p style="margin-bottom: 20px; color: #666;">Adicione os blocos de código HTML, CSS ou JavaScript. O sistema gerará explicações automáticas no estilo do manual.</p>
+
+                <div id="codeBlocksContainer"></div>
+
+                <div class="button-group" style="margin-top: 20px;">
+                    <button type="button" class="btn-secondary" onclick="addCodeBlock('html')">
+                        📄 Adicionar HTML
+                    </button>
+                    <button type="button" class="btn-secondary" onclick="addCodeBlock('css')">
+                        🎨 Adicionar CSS
+                    </button>
+                    <button type="button" class="btn-secondary" onclick="addCodeBlock('js')">
+                        ⚡ Adicionar JavaScript
+                    </button>
+                </div>
+
+                <hr style="margin: 30px 0; border: 1px solid #e0e0e0;">
+
+                <div class="button-group">
+                    <button type="button" id="btnGenerate" class="btn-secondary">
+                        👁️ Pré-visualizar
+                    </button>
+                    <button type="submit" id="btnSave" class="btn-primary">
+                        💾 Salvar Tópico
+                    </button>
+                </div>
+            </form>
+
+            <div id="previewArea" style="display: none; margin-top: 40px;">
+                <h2>👁️ Pré-visualização</h2>
+                <div id="previewContent" class="preview-container"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="add-topic.js"></script>
+</body>
+</html>

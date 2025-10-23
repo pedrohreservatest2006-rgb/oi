@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags Semânticas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>🐤 Tags Semânticas</h1>
+        
+        <p>Tags semânticas são elementos HTML que têm significado específico, descrevendo claramente seu conteúdo tanto para desenvolvedores quanto para navegadores e mecanismos de busca.</p>
+        
+        <h2>📋 Código Completo</h2>
+        <div class="code-block">
+            <code>
+&lt;!-- Endereço de contato --&gt;<br>
+&lt;address&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Empresa XYZ&lt;br&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Rua Exemplo, 123&lt;br&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Email: contato@exemplo.com<br>
+&lt;/address&gt;<br><br>
+
+&lt;!-- Artigo independente --&gt;<br>
+&lt;article&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Título do Artigo&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Conteúdo do artigo...&lt;/p&gt;<br>
+&lt;/article&gt;<br><br>
+
+&lt;!-- Conteúdo relacionado --&gt;<br>
+&lt;aside&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Artigos Relacionados&lt;/h3&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul&gt;&lt;li&gt;Link 1&lt;/li&gt;&lt;/ul&gt;<br>
+&lt;/aside&gt;<br><br>
+
+&lt;!-- Rodapé --&gt;<br>
+&lt;footer&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&copy; 2025 Meu Site&lt;/p&gt;<br>
+&lt;/footer&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 O que são Tags Semânticas?</h2>
+        
+        <h3>Semântica vs Não-Semântica</h3>
+        <div class="example-section">
+            <p><strong>Não-Semântica (não diz o que é):</strong></p>
+            <code>&lt;div&gt;, &lt;span&gt;</code>
+            
+            <p style="margin-top: 15px;"><strong>Semântica (diz exatamente o que é):</strong></p>
+            <code>&lt;header&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;footer&gt;</code>
+        </div>
+        
+        <h3>Por que usar?</h3>
+        <ul>
+            <li><strong>SEO:</strong> Mecanismos de busca entendem melhor o conteúdo</li>
+            <li><strong>Acessibilidade:</strong> Leitores de tela navegam melhor</li>
+            <li><strong>Manutenção:</strong> Código mais fácil de entender e manter</li>
+            <li><strong>Estrutura:</strong> Organização clara do documento</li>
+        </ul>
+        
+        <h2>🔍 Tag ADDRESS</h2>
+        
+        <h3>&lt;address&gt;</h3>
+        <p><strong>O que faz:</strong> Define informações de contato.</p>
+        <p><strong>Uso:</strong> Endereço físico, email, telefone, redes sociais.</p>
+        <p><strong>Contexto:</strong> Pode ser usado para contato do autor ou da organização.</p>
+        <div class="code-block">
+            <code>
+&lt;address&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;strong&gt;Empresa ABC&lt;/strong&gt;&lt;br&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Av. Paulista, 1000&lt;br&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;São Paulo - SP&lt;br&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Email: &lt;a href="mailto:contato@abc.com"&gt;contato@abc.com&lt;/a&gt;&lt;br&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Tel: (11) 1234-5678<br>
+&lt;/address&gt;
+            </code>
+        </div>
+        <div class="example-section">
+            <address>
+                <strong>Empresa ABC</strong><br>
+                Av. Paulista, 1000<br>
+                São Paulo - SP<br>
+                Email: <a href="mailto:contato@abc.com">contato@abc.com</a><br>
+                Tel: (11) 1234-5678
+            </address>
+        </div>
+        
+        <h2>🔍 Estrutura de Página</h2>
+        
+        <h3>&lt;header&gt; - Cabeçalho</h3>
+        <p><strong>O que faz:</strong> Define o cabeçalho de uma página ou seção.</p>
+        <p><strong>Conteúdo típico:</strong> Logo, navegação, título principal.</p>
+        <div class="code-block">
+            <code>
+&lt;header&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Meu Site&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;nav&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;a href="#home"&gt;Home&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;a href="#sobre"&gt;Sobre&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/nav&gt;<br>
+&lt;/header&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;nav&gt; - Navegação</h3>
+        <p><strong>O que faz:</strong> Define uma seção de navegação.</p>
+        <p><strong>Uso:</strong> Menus principais, breadcrumbs, índices.</p>
+        <div class="code-block">
+            <code>
+&lt;nav&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="sobre.html"&gt;Sobre&lt;/a&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="contato.html"&gt;Contato&lt;/a&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+&lt;/nav&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;main&gt; - Conteúdo Principal</h3>
+        <p><strong>O que faz:</strong> Define o conteúdo principal da página.</p>
+        <p><strong>Único:</strong> Apenas um &lt;main&gt; por página.</p>
+        <p><strong>Não inclui:</strong> Header, footer, sidebar que se repetem.</p>
+        <div class="code-block">
+            <code>
+&lt;main&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Bem-vindo&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Este é o conteúdo principal...&lt;/p&gt;<br>
+&lt;/main&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;footer&gt; - Rodapé</h3>
+        <p><strong>O que faz:</strong> Define o rodapé de uma página ou seção.</p>
+        <p><strong>Conteúdo típico:</strong> Copyright, links, informações de contato.</p>
+        <div class="code-block">
+            <code>
+&lt;footer&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&copy; 2025 Meu Site. Todos os direitos reservados.&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;address&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Email: contato@meusite.com<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/address&gt;<br>
+&lt;/footer&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 Conteúdo</h2>
+        
+        <h3>&lt;article&gt; - Artigo</h3>
+        <p><strong>O que faz:</strong> Define conteúdo independente e autocontido.</p>
+        <p><strong>Uso:</strong> Posts de blog, notícias, comentários, widgets.</p>
+        <p><strong>Teste:</strong> O conteúdo faz sentido sozinho? Então use &lt;article&gt;.</p>
+        <div class="code-block">
+            <code>
+&lt;article&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Como Aprender HTML&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Publicado em 15/01/2024&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;HTML é a base da web...&lt;/p&gt;<br>
+&lt;/article&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;section&gt; - Seção</h3>
+        <p><strong>O que faz:</strong> Agrupa conteúdo relacionado tematicamente.</p>
+        <p><strong>Uso:</strong> Capítulos, abas, seções numeradas.</p>
+        <p><strong>Dica:</strong> Geralmente tem um título (h2, h3, etc.).</p>
+        <div class="code-block">
+            <code>
+&lt;section&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Nossos Serviços&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Oferecemos desenvolvimento web...&lt;/p&gt;<br>
+&lt;/section&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;aside&gt; - Conteúdo Relacionado</h3>
+        <p><strong>O que faz:</strong> Define conteúdo relacionado ao conteúdo principal.</p>
+        <p><strong>Uso:</strong> Sidebar, caixas de informação, anúncios, links relacionados.</p>
+        <div class="code-block">
+            <code>
+&lt;aside&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Artigos Relacionados&lt;/h3&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="#"&gt;Introdução ao CSS&lt;/a&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="#"&gt;JavaScript Básico&lt;/a&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+&lt;/aside&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 Outras Tags Semânticas</h2>
+        
+        <h3>&lt;figure&gt; e &lt;figcaption&gt;</h3>
+        <p><strong>O que fazem:</strong> Agrupam imagem e sua legenda.</p>
+        <div class="code-block">
+            <code>
+&lt;figure&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="grafico.png" alt="Gráfico de vendas"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;figcaption&gt;Figura 1: Crescimento de vendas em 2024&lt;/figcaption&gt;<br>
+&lt;/figure&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;time&gt;</h3>
+        <p><strong>O que faz:</strong> Representa data/hora de forma legível por máquinas.</p>
+        <div class="code-block">
+            <code>
+&lt;p&gt;Publicado em &lt;time datetime="2024-01-15"&gt;15 de janeiro de 2024&lt;/time&gt;&lt;/p&gt;
+            </code>
+        </div>
+        
+        <h3>&lt;mark&gt;</h3>
+        <p><strong>O que faz:</strong> Destaca texto relevante ou importante.</p>
+        <div class="code-block">
+            <code>
+&lt;p&gt;Procure por &lt;mark&gt;HTML semântico&lt;/mark&gt; nos resultados.&lt;/p&gt;
+            </code>
+        </div>
+        <div class="example-section">
+            <p>Procure por <mark>HTML semântico</mark> nos resultados.</p>
+        </div>
+        
+        <h2>📊 Estrutura Completa</h2>
+        <div class="code-block">
+            <code>
+&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="pt-br"&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Meu Site&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;header&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Meu Site&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;nav&gt;Menu&lt;/nav&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/header&gt;<br><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;main&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;article&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Artigo Principal&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Conteúdo...&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/article&gt;<br><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;aside&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Relacionados&lt;/h3&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/aside&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/main&gt;<br><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;footer&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;address&gt;Contato&lt;/address&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/footer&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+            </code>
+        </div>
+        
+        <h2>📊 Tabela Resumo</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Tag</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Significado</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Uso</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;header&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Cabeçalho</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Topo da página/seção</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;nav&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Navegação</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Menus e links</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;main&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Principal</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Conteúdo único</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;article&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Artigo</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Conteúdo independente</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;section&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Seção</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Agrupamento temático</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;aside&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Lateral</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Conteúdo relacionado</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;footer&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Rodapé</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Fim da página/seção</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;address&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Endereço</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Informações de contato</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Use tags semânticas sempre que possível:</strong> Evite &lt;div&gt; genéricos</li>
+            <li><strong>Um &lt;main&gt; por página:</strong> Representa o conteúdo único</li>
+            <li><strong>&lt;article&gt; deve ser independente:</strong> Faz sentido sozinho?</li>
+            <li><strong>&lt;section&gt; agrupa conteúdo relacionado:</strong> Geralmente tem título</li>
+            <li><strong>&lt;aside&gt; é complementar:</strong> Não é essencial para entender o conteúdo principal</li>
+            <li><strong>&lt;address&gt; para contato:</strong> Não para endereços postais genéricos</li>
+            <li><strong>Melhora SEO:</strong> Mecanismos de busca entendem melhor a estrutura</li>
+            <li><strong>Acessibilidade:</strong> Leitores de tela navegam melhor com semântica</li>
+        </ul>
+    </div>
+</body>
+</html>

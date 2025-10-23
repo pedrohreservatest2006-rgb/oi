@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formatação de Texto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>✍️ Formatação de Texto</h1>
+        
+        <p>HTML oferece várias tags para formatar texto. Algumas são apenas visuais, outras têm significado semântico.</p>
+        
+        <h2>📋 Código Completo</h2>
+        <div class="code-block">
+            <code>
+&lt;!-- Negrito --&gt;<br>
+&lt;b&gt;Texto em negrito&lt;/b&gt; (não semântico)<br>
+&lt;strong&gt;Texto importante&lt;/strong&gt; (semântico)<br><br>
+
+&lt;!-- Itálico --&gt;<br>
+&lt;i&gt;Texto em itálico&lt;/i&gt; (não semântico)<br>
+&lt;em&gt;Texto com ênfase&lt;/em&gt; (semântico)<br><br>
+
+&lt;!-- Sublinhado --&gt;<br>
+&lt;u&gt;Texto sublinhado&lt;/u&gt;<br><br>
+
+&lt;!-- Riscado --&gt;<br>
+&lt;s&gt;Texto riscado&lt;/s&gt;<br>
+&lt;del&gt;Texto deletado&lt;/del&gt; (semântico)<br><br>
+
+&lt;!-- Marcado --&gt;<br>
+&lt;mark&gt;Texto destacado&lt;/mark&gt;<br><br>
+
+&lt;!-- Pequeno --&gt;<br>
+&lt;small&gt;Texto pequeno&lt;/small&gt;<br><br>
+
+&lt;!-- Subscrito e Sobrescrito --&gt;<br>
+H&lt;sub&gt;2&lt;/sub&gt;O (água)<br>
+x&lt;sup&gt;2&lt;/sup&gt; (x ao quadrado)
+            </code>
+        </div>
+        
+        <h2>🔍 Negrito / Destaque</h2>
+        
+        <h3>&lt;b&gt; - Bold (Negrito)</h3>
+        <p><strong>O que faz:</strong> Deixa o texto em negrito.</p>
+        <p><strong>Semântica:</strong> NÃO tem significado especial.</p>
+        <p><strong>Uso:</strong> Apenas para estilo visual.</p>
+        <div class="code-block">
+            <code>&lt;p&gt;Este é um &lt;b&gt;texto em negrito&lt;/b&gt;&lt;/p&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Este é um <b>texto em negrito</b></p>
+        </div>
+        
+        <h3>&lt;strong&gt; - Forte Importância</h3>
+        <p><strong>O que faz:</strong> Indica que o texto é importante.</p>
+        <p><strong>Semântica:</strong> TEM significado (importância).</p>
+        <p><strong>Uso:</strong> Para conteúdo realmente importante.</p>
+        <p><strong>Aparência:</strong> Também fica em negrito.</p>
+        <div class="code-block">
+            <code>&lt;p&gt;Este é um &lt;strong&gt;texto importante&lt;/strong&gt;&lt;/p&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Este é um <strong>texto importante</strong></p>
+        </div>
+        
+        <h3>Quando Usar Cada Um?</h3>
+        <ul>
+            <li><strong>&lt;b&gt;:</strong> Apenas para destacar visualmente (nomes de produtos, palavras-chave)</li>
+            <li><strong>&lt;strong&gt;:</strong> Para conteúdo importante (avisos, alertas, informações críticas)</li>
+        </ul>
+        
+        <h2>🔍 Itálico / Ênfase</h2>
+        
+        <h3>&lt;i&gt; - Italic (Itálico)</h3>
+        <p><strong>O que faz:</strong> Deixa o texto em itálico.</p>
+        <p><strong>Semântica:</strong> NÃO tem significado especial.</p>
+        <p><strong>Uso:</strong> Termos técnicos, palavras estrangeiras, pensamentos.</p>
+        <div class="code-block">
+            <code>&lt;p&gt;Este é um &lt;i&gt;texto em itálico&lt;/i&gt;&lt;/p&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Este é um <i>texto em itálico</i></p>
+        </div>
+        
+        <h3>&lt;em&gt; - Emphasis (Ênfase)</h3>
+        <p><strong>O que faz:</strong> Indica ênfase no texto.</p>
+        <p><strong>Semântica:</strong> TEM significado (ênfase).</p>
+        <p><strong>Uso:</strong> Para enfatizar palavras importantes.</p>
+        <p><strong>Aparência:</strong> Também fica em itálico.</p>
+        <div class="code-block">
+            <code>&lt;p&gt;Este é um &lt;em&gt;texto com ênfase&lt;/em&gt;&lt;/p&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Este é um <em>texto com ênfase</em></p>
+        </div>
+        
+        <h3>Quando Usar Cada Um?</h3>
+        <ul>
+            <li><strong>&lt;i&gt;:</strong> Termos técnicos, nomes científicos, palavras em outro idioma</li>
+            <li><strong>&lt;em&gt;:</strong> Para dar ênfase real ao significado da palavra</li>
+        </ul>
+        
+        <h2>🔍 Outras Formatações</h2>
+        
+        <h3>&lt;u&gt; - Underline (Sublinhado)</h3>
+        <div class="code-block">
+            <code>&lt;u&gt;Texto sublinhado&lt;/u&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><u>Texto sublinhado</u></p>
+        </div>
+        <p><strong>Cuidado:</strong> Pode ser confundido com links!</p>
+        
+        <h3>&lt;s&gt; e &lt;del&gt; - Riscado</h3>
+        <div class="code-block">
+            <code>
+&lt;s&gt;Texto riscado&lt;/s&gt; (não semântico)<br>
+&lt;del&gt;Texto deletado&lt;/del&gt; (semântico - indica remoção)
+            </code>
+        </div>
+        <div class="example-section">
+            <p><s>Preço antigo: R$ 100</s></p>
+            <p><del>Este conteúdo foi removido</del></p>
+        </div>
+        
+        <h3>&lt;ins&gt; - Inserted (Inserido)</h3>
+        <div class="code-block">
+            <code>&lt;ins&gt;Texto inserido&lt;/ins&gt;</code>
+        </div>
+        <div class="example-section">
+            <p><ins>Este conteúdo foi adicionado</ins></p>
+        </div>
+        <p><strong>Aparência:</strong> Texto sublinhado.</p>
+        
+        <h3>&lt;mark&gt; - Marcado/Destacado</h3>
+        <div class="code-block">
+            <code>&lt;mark&gt;Texto destacado&lt;/mark&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Este é um <mark>texto destacado</mark> importante</p>
+        </div>
+        <p><strong>Aparência:</strong> Fundo amarelo (como marca-texto).</p>
+        
+        <!-- Adicionada seção sobre tag <big> -->
+        <h3>&lt;big&gt; - Texto Grande</h3>
+        <div class="code-block">
+            <code>&lt;big&gt;Texto grande&lt;/big&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Texto normal <big>texto grande</big></p>
+        </div>
+        <p><strong>⚠️ Atenção:</strong> Esta tag está <strong>obsoleta em HTML5</strong>. Use CSS para aumentar o tamanho do texto.</p>
+        <p><strong>Alternativa moderna:</strong> <code>&lt;span style="font-size: 1.2em;"&gt;Texto grande&lt;/span&gt;</code></p>
+        
+        <h3>&lt;small&gt; - Texto Pequeno</h3>
+        <div class="code-block">
+            <code>&lt;small&gt;Texto pequeno&lt;/small&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Texto normal <small>texto pequeno</small></p>
+        </div>
+        <p><strong>Uso:</strong> Notas de rodapé, disclaimers, texto legal.</p>
+        
+        <h3>&lt;sub&gt; - Subscrito</h3>
+        <div class="code-block">
+            <code>H&lt;sub&gt;2&lt;/sub&gt;O</code>
+        </div>
+        <div class="example-section">
+            <p>Fórmula da água: H<sub>2</sub>O</p>
+        </div>
+        <p><strong>Uso:</strong> Fórmulas químicas, notações matemáticas.</p>
+        
+        <h3>&lt;sup&gt; - Sobrescrito</h3>
+        <div class="code-block">
+            <code>x&lt;sup&gt;2&lt;/sup&gt;</code>
+        </div>
+        <div class="example-section">
+            <p>Equação: x<sup>2</sup> + y<sup>2</sup> = z<sup>2</sup></p>
+        </div>
+        <p><strong>Uso:</strong> Expoentes, notas de rodapé (1<sup>st</sup>, 2<sup>nd</sup>).</p>
+        
+        <h2>📊 Tabela Resumo</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Tag</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Aparência</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Semântica</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Uso</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;b&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Negrito</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Destaque visual</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;strong&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Negrito</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Importância</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;i&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Itálico</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Termos técnicos</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;em&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Itálico</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Ênfase</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;mark&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Destacado</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Sim</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Realce</td>
+                </tr>
+                <!-- Adicionada linha para tag <big> na tabela -->
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;big&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Texto maior</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Não</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">⚠️ Obsoleto (use CSS)</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Prefira tags semânticas:</strong> Use &lt;strong&gt; e &lt;em&gt; quando possível</li>
+            <li><strong>Não abuse:</strong> Muito texto formatado dificulta a leitura</li>
+            <li><strong>Combine com CSS:</strong> Para controle total da aparência</li>
+            <li><strong>Acessibilidade:</strong> Tags semânticas ajudam leitores de tela</li>
+            <li><strong>Consistência:</strong> Use o mesmo padrão em todo o site</li>
+            <!-- Adicionada boa prática sobre tags obsoletas -->
+            <li><strong>Evite tags obsoletas:</strong> Não use &lt;big&gt;, &lt;center&gt;, &lt;font&gt; - prefira CSS moderno</li>
+        </ul>
+    </div>
+</body>
+</html>

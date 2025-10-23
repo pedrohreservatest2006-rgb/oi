@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hierarquia de Títulos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content-page">
+        <a href="index.html" class="back-button">← Voltar ao Menu</a>
+        
+        <h1>📋 Hierarquia de Títulos</h1>
+        
+        <p>HTML oferece seis níveis de títulos (headings) para estruturar o conteúdo da página de forma hierárquica, do mais importante (H1) ao menos importante (H6).</p>
+        
+        <h2>📋 Código Completo</h2>
+        <div class="code-block">
+            <code>
+&lt;h1&gt;Título Principal (H1)&lt;/h1&gt;<br>
+&lt;h2&gt;Subtítulo (H2)&lt;/h2&gt;<br>
+&lt;h3&gt;Seção (H3)&lt;/h3&gt;<br>
+&lt;h4&gt;Subseção (H4)&lt;/h4&gt;<br>
+&lt;h5&gt;Tópico (H5)&lt;/h5&gt;<br>
+&lt;h6&gt;Subtópico (H6)&lt;/h6&gt;
+            </code>
+        </div>
+        
+        <h2>🔍 Os Seis Níveis</h2>
+        
+        <h3>&lt;h1&gt; - Título Principal</h3>
+        <p><strong>O que é:</strong> O título mais importante da página.</p>
+        <p><strong>Uso:</strong> Apenas UM por página (geralmente o título principal).</p>
+        <p><strong>Importância:</strong> Crucial para SEO e acessibilidade.</p>
+        <div class="code-block">
+            <code>&lt;h1&gt;Bem-vindo ao Meu Site&lt;/h1&gt;</code>
+        </div>
+        <div class="example-section">
+            <h1 style="margin: 0;">Bem-vindo ao Meu Site</h1>
+        </div>
+        
+        <h3>&lt;h2&gt; - Subtítulo</h3>
+        <p><strong>O que é:</strong> Seções principais do conteúdo.</p>
+        <p><strong>Uso:</strong> Divide o conteúdo em grandes seções.</p>
+        <div class="code-block">
+            <code>&lt;h2&gt;Sobre Nós&lt;/h2&gt;<br>
+&lt;h2&gt;Nossos Serviços&lt;/h2&gt;<br>
+&lt;h2&gt;Contato&lt;/h2&gt;</code>
+        </div>
+        <div class="example-section">
+            <h2 style="margin: 0;">Sobre Nós</h2>
+        </div>
+        
+        <h3>&lt;h3&gt; - Seção</h3>
+        <p><strong>O que é:</strong> Subseções dentro de um H2.</p>
+        <p><strong>Uso:</strong> Divide seções H2 em partes menores.</p>
+        <div class="code-block">
+            <code>&lt;h2&gt;Nossos Serviços&lt;/h2&gt;<br>
+&lt;h3&gt;Desenvolvimento Web&lt;/h3&gt;<br>
+&lt;h3&gt;Design Gráfico&lt;/h3&gt;<br>
+&lt;h3&gt;Marketing Digital&lt;/h3&gt;</code>
+        </div>
+        <div class="example-section">
+            <h3 style="margin: 0;">Desenvolvimento Web</h3>
+        </div>
+        
+        <h3>&lt;h4&gt; - Subseção</h3>
+        <p><strong>O que é:</strong> Divisões dentro de um H3.</p>
+        <p><strong>Uso:</strong> Para detalhes mais específicos.</p>
+        <div class="code-block">
+            <code>&lt;h3&gt;Desenvolvimento Web&lt;/h3&gt;<br>
+&lt;h4&gt;Front-end&lt;/h4&gt;<br>
+&lt;h4&gt;Back-end&lt;/h4&gt;</code>
+        </div>
+        <div class="example-section">
+            <h4 style="margin: 0;">Front-end</h4>
+        </div>
+        
+        <h3>&lt;h5&gt; e &lt;h6&gt; - Tópicos Menores</h3>
+        <p><strong>O que são:</strong> Níveis mais específicos de organização.</p>
+        <p><strong>Uso:</strong> Raramente necessários, use apenas se realmente precisar.</p>
+        <div class="code-block">
+            <code>&lt;h4&gt;Front-end&lt;/h4&gt;<br>
+&lt;h5&gt;HTML&lt;/h5&gt;<br>
+&lt;h6&gt;Tags Básicas&lt;/h6&gt;</code>
+        </div>
+        <div class="example-section">
+            <h5 style="margin: 0;">HTML</h5>
+            <h6 style="margin: 0;">Tags Básicas</h6>
+        </div>
+        
+        <h2>🔍 Hierarquia Correta</h2>
+        
+        <h3>Estrutura Ideal</h3>
+        <div class="code-block">
+            <code>
+&lt;h1&gt;Título da Página&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Seção 1&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Subseção 1.1&lt;/h3&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Subseção 1.2&lt;/h3&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h4&gt;Detalhe 1.2.1&lt;/h4&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Seção 2&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Subseção 2.1&lt;/h3&gt;
+            </code>
+        </div>
+        
+        <h3>❌ Erros Comuns</h3>
+        <div class="example-section">
+            <p><strong>Não pule níveis:</strong></p>
+            <div style="background: #ffebee; padding: 10px; border-radius: 5px; margin: 10px 0;">
+                <code>
+&lt;h1&gt;Título&lt;/h1&gt;<br>
+&lt;h3&gt;Subseção&lt;/h3&gt; ❌ Pulou o H2!
+                </code>
+            </div>
+            
+            <p><strong>Não use para tamanho:</strong></p>
+            <div style="background: #ffebee; padding: 10px; border-radius: 5px; margin: 10px 0;">
+                <code>
+&lt;h3&gt;Texto grande&lt;/h3&gt; ❌ Use CSS para tamanho!
+                </code>
+            </div>
+            
+            <p><strong>Apenas um H1:</strong></p>
+            <div style="background: #ffebee; padding: 10px; border-radius: 5px; margin: 10px 0;">
+                <code>
+&lt;h1&gt;Título 1&lt;/h1&gt;<br>
+&lt;h1&gt;Título 2&lt;/h1&gt; ❌ Apenas um H1 por página!
+                </code>
+            </div>
+        </div>
+        
+        <h3>✅ Bom Exemplo</h3>
+        <div class="example-section">
+            <div style="background: #e8f5e9; padding: 10px; border-radius: 5px;">
+                <code>
+&lt;h1&gt;Guia de HTML&lt;/h1&gt;<br>
+&lt;p&gt;Introdução ao HTML...&lt;/p&gt;<br><br>
+
+&lt;h2&gt;Estrutura Básica&lt;/h2&gt;<br>
+&lt;p&gt;Todo documento HTML...&lt;/p&gt;<br><br>
+
+&lt;h3&gt;Tag HTML&lt;/h3&gt;<br>
+&lt;p&gt;A tag html...&lt;/p&gt;<br><br>
+
+&lt;h3&gt;Tag Head&lt;/h3&gt;<br>
+&lt;p&gt;A tag head...&lt;/p&gt;<br><br>
+
+&lt;h2&gt;Formatação de Texto&lt;/h2&gt;<br>
+&lt;p&gt;HTML oferece...&lt;/p&gt;
+                </code>
+            </div>
+        </div>
+        
+        <h2>🔍 Importância para SEO</h2>
+        
+        <h3>Por que a hierarquia importa?</h3>
+        <div class="example-section">
+            <ul>
+                <li><strong>Mecanismos de busca:</strong> Usam títulos para entender o conteúdo</li>
+                <li><strong>H1:</strong> Indica o tema principal da página</li>
+                <li><strong>H2-H6:</strong> Mostram a estrutura e subtemas</li>
+                <li><strong>Ranking:</strong> Boa hierarquia melhora posicionamento no Google</li>
+            </ul>
+        </div>
+        
+        <h3>Dicas de SEO</h3>
+        <ul>
+            <li>Use palavras-chave relevantes nos títulos</li>
+            <li>Mantenha títulos descritivos e claros</li>
+            <li>Não repita o mesmo título em várias páginas</li>
+            <li>H1 deve ser único e descrever o conteúdo principal</li>
+        </ul>
+        
+        <h2>🔍 Acessibilidade</h2>
+        
+        <h3>Leitores de Tela</h3>
+        <p><strong>Como funcionam:</strong> Leitores de tela usam títulos para navegar pela página.</p>
+        <p><strong>Benefício:</strong> Usuários podem pular entre seções rapidamente.</p>
+        <div class="example-section">
+            <p><strong>Navegação típica:</strong></p>
+            <ol>
+                <li>Usuário pressiona tecla de atalho para títulos</li>
+                <li>Leitor de tela lista todos os H1, H2, H3...</li>
+                <li>Usuário escolhe para qual seção ir</li>
+            </ol>
+        </div>
+        
+        <h2>🔍 Estilização com CSS</h2>
+        
+        <h3>Separar Estrutura de Aparência</h3>
+        <p><strong>Regra:</strong> Use títulos para estrutura, CSS para aparência.</p>
+        <div class="code-block">
+            <code>
+/* CSS */<br>
+h1 {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;font-size: 2.5rem;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;color: #333;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;margin-bottom: 1rem;<br>
+}<br><br>
+
+h2 {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;font-size: 2rem;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;color: #666;<br>
+}<br><br>
+
+h3 {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;font-size: 1.5rem;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;color: #999;<br>
+}
+            </code>
+        </div>
+        
+        <h2>📊 Tabela Resumo</h2>
+        <div class="example-section">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Tag</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Nível</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Uso</th>
+                    <th style="padding: 0.5rem; border: 1px solid #ddd;">Quantidade</th>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;h1&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">1</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Título principal</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">1 por página</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;h2&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">2</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Seções principais</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Múltiplos</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;h3&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">3</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Subseções</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Múltiplos</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;h4&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">4</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Detalhes</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Conforme necessário</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;h5&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">5</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Tópicos menores</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Raramente usado</td>
+                </tr>
+                <tr>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">&lt;h6&gt;</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">6</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Subtópicos</td>
+                    <td style="padding: 0.5rem; border: 1px solid #ddd;">Raramente usado</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>💡 Boas Práticas</h2>
+        <ul>
+            <li><strong>Um H1 por página:</strong> Representa o tema principal</li>
+            <li><strong>Não pule níveis:</strong> Vá de H1 → H2 → H3, não H1 → H3</li>
+            <li><strong>Ordem lógica:</strong> Mantenha hierarquia que faça sentido</li>
+            <li><strong>Não use para estilo:</strong> Use CSS para controlar tamanho e aparência</li>
+            <li><strong>Seja descritivo:</strong> Títulos devem indicar claramente o conteúdo</li>
+            <li><strong>Consistência:</strong> Use o mesmo padrão em todo o site</li>
+            <li><strong>Palavras-chave:</strong> Inclua termos relevantes para SEO</li>
+            <li><strong>Acessibilidade:</strong> Lembre-se que leitores de tela dependem da hierarquia</li>
+        </ul>
+    </div>
+</body>
+</html>
